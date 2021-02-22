@@ -5,6 +5,7 @@ The 8 puzzle is a 3x3  sliding puzzle that consists of 8 numbered square tiles i
 ### _How to Use and Create Product_
 * [How to Use Program](#how-to-use-program)
 * [How to Create Program](#how-to-create-program)
+* [References](#references)
 
 #### How to Use Program
 This program serves to demonstrate the A* algorithm in action with the use of Manhattan distance as the heuristic. It will show the user how to solve the puzzles listed in the input.txt if it is solvable; otherwise, it will state the puzzle cannot be solved and move to the next puzzle if applicable. 
@@ -29,3 +30,7 @@ If the puzzle is not solvable it will state that there is no solution and will c
 All outputs are displayed on the screen and the program will stop running after it has encountered all the puzzles in the file. 
 
 #### How to Create Program
+
+#### References
+https://blog.goodaudience.com/solving-8-puzzle-using-a-algorithm-7b509c331288
+https://www.geeksforgeeks.org/check-instance-8-puzzle-solvable/
