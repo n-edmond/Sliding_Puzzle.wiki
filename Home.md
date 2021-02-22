@@ -30,7 +30,9 @@ If the puzzle is not solvable it will state that there is no solution and will c
 All outputs are displayed on the screen and the program will stop running after it has encountered all the puzzles in the file. 
 
 #### How to Create Program
+IN PROGRESS
 
 #### References
 https://blog.goodaudience.com/solving-8-puzzle-using-a-algorithm-7b509c331288
+
 https://www.geeksforgeeks.org/check-instance-8-puzzle-solvable/
