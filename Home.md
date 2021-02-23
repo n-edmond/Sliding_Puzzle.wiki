@@ -2,7 +2,7 @@
 
 The 8 puzzle is a 3x3  sliding puzzle that consists of 8 numbered square tiles in no particular order and 1 empty slot. The empty space allows for a tile to move vertically up or down or horizontally to the right or left depending on the location of the empty space in relation to the tile the user wishes to move. The goal of the puzzle is to get the starting state of the puzzle into a goal state in which the numbers are all in order and the empty space is on the lower right-hand side.
 
-### _How to Use and Create Product_
+### TABLE OF CONTENT
 * [How to Use Program](#how-to-use-program)
 * [How to Create Program](#how-to-create-program)
 * [References](#references)
